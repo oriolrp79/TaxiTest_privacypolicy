@@ -1,6 +1,6 @@
 # Privacy Policy for TaxiTest
 
-**Last updated:** November 26, 2026
+**Last updated:** December 12, 2026
 
 TaxiTest ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains our practices regarding data collection, usage, and information sources when you use our mobile application.
 
@@ -9,6 +9,7 @@ TaxiTest is designed as an educational tool to help candidates prepare for the m
 
 - **Account Authentication (Google & Apple Sign-In):** To access the 24-hour free trial and manage full access licensing across sessions, the app requires you to sign in using your Google or Apple account via Firebase Authentication. Through this process, we receive and store basic account identifiers—specifically your email address, display name (if provided by the authentication provider), and a unique user identifier (UID).
 - **Trial & Licensing Records:** We store your account UID, email address, account creation timestamp, and access status in Google Cloud Firestore solely to prevent abuse of the 24-hour free trial period and to verify your full-access entitlement.
+- **Internal Usage Statistics:** To improve the study experience, we collect basic, non-advertising usage metrics (such as app opens, completed study sessions, and feature usage) stored securely in Google Cloud Firestore and associated with your account status.
 - **User Feedback & Diagnostic Data:** If you choose to voluntarily submit a suggestion, bug report, or feedback through the app, we collect the content of your message along with basic technical diagnostic information (such as your device model, operating system version, app version, and timestamp). If you are signed in, this feedback may be associated with your account UID or email address exclusively to troubleshoot technical issues, improve app functionality, and respond to your inquiry.
 - **No Tracking or Advertising SDKs:** The app does not include third-party behavioral tracking libraries, advertising SDKs, or user profiling tools for marketing purposes.
 
