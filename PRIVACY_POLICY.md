@@ -1,6 +1,3 @@
----
----
-
 # Privacy Policy for TaxiTest
 
 **Last updated:** December 12, 2026
